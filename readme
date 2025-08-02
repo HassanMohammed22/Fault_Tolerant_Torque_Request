@@ -1,0 +1,2 @@
+Developed a fault-tolerant torque request system based on throttle input, gear position,
+and drive mode, with Limp Mode fallback logic.
